@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Merry Christmas</string>
+    <string name="badge_day_25">Day 25</string>
+    <string name="greeting_title">MERRY CHRISTMAS</string>
+    <string name="greeting_subtitle">Wishing you joy, warmth and a little Christmas magic.</string>
+    <string name="hint_tap_fireworks">Tap anywhere for fireworks</string>
+    <string name="card_accessibility_label">Interactive Merry Christmas Card. Tap anywhere to launch fireworks.</string>
 </resources>
